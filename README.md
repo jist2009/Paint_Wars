@@ -1,3 +1,25 @@
+# Remarques 
+
+J'ai implémenté le code des différents robots. 
+En dehors, les arènes et des configurations ont été données par l'UE.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # =-= TETRACOMPOSIBOT =-=
 
 _"With the Tetracomposibot it has now become possible to play and compose REAL simple robot demo"_
